@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Data and large weights (keep checkpoints/local, track code)
+*.tar
+*.zip
+*.nii
+*.nii.gz
+BraTS2021_Training_Data/
+data/raw/
+data/processed/
+
+# Checkpoint weights (can be huge)
+checkpoints/*.pth
+
+# Logs and outputs
+logs/*.log

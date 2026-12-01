@@ -1,0 +1,50 @@
+{
+    "total_evaluated_cases": 5,
+    "metrics": {
+        "dice_similarity_coefficient": {
+            "mean": 0.2477,
+            "std": 0.1941,
+            "median": 0.1651,
+            "min": 0.0265,
+            "max": 0.5453
+        },
+        "intersection_over_union": {
+            "mean": 0.1563,
+            "std": 0.1354,
+            "median": 0.09,
+            "min": 0.0134,
+            "max": 0.3748
+        },
+        "precision": {
+            "mean": 0.1568,
+            "std": 0.1361,
+            "median": 0.0901,
+            "min": 0.0134,
+            "max": 0.377
+        },
+        "recall_sensitivity": {
+            "mean": 0.9916,
+            "std": 0.0061,
+            "median": 0.9935,
+            "min": 0.9846,
+            "max": 0.9998
+        },
+        "specificity": {
+            "mean": 0.7848,
+            "std": 0.053,
+            "median": 0.7721,
+            "min": 0.7265,
+            "max": 0.8686
+        },
+        "hausdorff_distance": {
+            "mean": 87.88,
+            "std": 7.86,
+            "median": 87.3,
+            "min": 75.92,
+            "max": 100.74,
+            "valid_cases": 5
+        }
+    },
+    "checkpoint_evaluated": "best_model.pth",
+    "threshold": 0.5
+}

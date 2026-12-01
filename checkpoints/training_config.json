@@ -1,0 +1,49 @@
+{
+    "dataset_dir": "C:\\Users\\prakr\\OneDrive\\Desktop\\BraTS\\BraTS2021_Training_Data",
+    "modalities": [
+        "t1",
+        "t1ce",
+        "t2",
+        "flair"
+    ],
+    "original_volume_shape": [
+        240,
+        240,
+        155
+    ],
+    "patch_size": [
+        128,
+        128,
+        128
+    ],
+    "in_channels": 4,
+    "out_channels": 1,
+    "split_ratios": {
+        "train": 0.7,
+        "val": 0.15,
+        "test": 0.15
+    },
+    "random_seed": 42,
+    "device": "cpu",
+    "encoder_channels": [
+        32,
+        64,
+        128
+    ],
+    "bottleneck_channels": 256,
+    "decoder_channels": [
+        128,
+        64,
+        32
+    ],
+    "batch_size": 2,
+    "learning_rate": 0.0001,
+    "weight_decay": 1e-05,
+    "num_epochs": 30,
+    "t_max": 30,
+    "min_lr": 1e-06,
+    "dice_smooth": 1e-06,
+    "sigmoid_threshold": 0.5,
+    "use_amp": false,
+    "gradient_accumulation_steps": 1
+}
